@@ -1,0 +1,104 @@
+
+body{
+  background-image: url(images/images.jpg);
+  background-repeat: none;
+  background-size:cover;
+  background-position:center;
+  min-height: 100vh;
+}
+.img-box {
+  display: flex;
+  justify-content:center;
+  align-items:center;
+
+}
+
+
+
+
+.logo {
+  width: 250px;
+  border-radius: 35px;
+  box-shadow: 0 0 0 0px rgba(0, 0, 0, 0);
+  transition: all 0.5s ease; 
+}
+
+.logo:hover {
+ transform: scale(1.1);
+  box-shadow: 0 0 25px 10px rgba(0, 51, 255, 0.7);
+}
+
+
+
+.back {
+  background-color: rgba(255, 255, 255, 0.093);
+  width: 1000px;
+  height: 600px;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;   
+  margin-top: 80px;
+margin-left: 280px;
+backdrop-filter: blur(8px);
+border-radius: 50px;
+border: 1px solid white;
+}
+
+.logo {
+  width: 250px;
+ margin-left:80px;
+}
+.intro{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+.button{
+  padding: 12px 25px;
+  background-color: #3453db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+transition: transform 0.1s ease, box-shadow 0.1s ease;
+font-size: 20px;
+
+}
+.button:hover{
+  background-color: #ffffff;
+  color:blue
+}
+.button:active{
+  transform: scale(0.95);
+  box-shadow: 0 0 2px 6px rgba(0, 0, 0, 0.507); 
+}
+.intro{
+  background-color:#0000007b;
+  backdrop-filter: blur(5px);
+  border-radius:15px;
+  border: 3px solid white;
+  width: 330px;
+  margin-left: 200px;
+  padding:  30px;
+}
+
+.socialicons {
+  display: flex;
+  gap: 15px;        
+  margin-top: 20px;   
+  align-items: center;
+}
+
+.socialicons a {
+  font-size: 28px;   
+  color: #ffffff;   
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.socialicons a:hover {
+  transform: translateY(-3px);
+  color: #5865f2; 
+}
+
+
+
